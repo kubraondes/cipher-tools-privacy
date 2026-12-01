@@ -321,14 +321,14 @@ html:not([data-fixed-lang])[lang="tr"] .langmenu a[data-set-lang="tr"] { backgro
 .legal h3 { font-size: 18px; margin: 24px 0 8px; }
 .legal p, .legal li { font-size: 16.5px; }
 .legal p { margin: 0 0 14px; }
-.legal ul, .legal ol { padding-left: 22px; margin: 0 0 16px; }
+.legal ul, .legal ol { padding-inline-start: 22px; margin: 0 0 16px; }
 .legal li { margin: 4px 0; }
 .legal li::marker { color: var(--accent); }
 .legal a { color: var(--accent); text-underline-offset: 3px; overflow-wrap: anywhere; }
 .legal .intro, .legal .updated, .legal .note { color: var(--muted); }
 .legal hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
 .legal table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 15px; display: block; overflow-x: auto; }
-.legal th, .legal td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.legal th, .legal td { text-align: start; padding-block: 10px; padding-inline: 0 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .legal .box { padding: 16px 18px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); margin: 16px 0; }
 .legal code { font-family: var(--mono); font-size: .9em; background: var(--sunk); padding: 1px 6px; border-radius: 6px; }
 .legal footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
