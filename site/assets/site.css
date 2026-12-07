@@ -294,7 +294,7 @@ html:not([data-fixed-lang])[lang="tr"] .langmenu a[data-set-lang="tr"] { backgro
 @media (max-width: 820px) { .vids { grid-template-columns: 1fr 1fr; } .vids > div:first-child { grid-column: 1 / -1; } }
 .shots { list-style: none; margin: 0; padding: 0 0 8px; display: grid; grid-auto-flow: column; grid-auto-columns: clamp(170px, 19vw, 220px); gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; }
 .shots li { scroll-snap-align: start; }
-.shots img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 22px; border: 1px solid var(--line); background: var(--a-bg, var(--sunk)); }
+.shots img { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--line); background: var(--a-bg, var(--sunk)); }
 .langs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
 .langs-grid div { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 13px 16px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
 .langs-grid span:last-child { font-family: var(--mono); font-size: 12px; color: var(--muted); }

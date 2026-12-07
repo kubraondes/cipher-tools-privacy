@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="it" data-fixed-lang>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ok Ustası — Gioco di logica rilassante, senza timer</title>
+<meta name="description" content="Tocca una freccia e scivolerà fuori nella direzione in cui punta. Se un&#x27;altra freccia le sbarra la strada, la urta e torna indietro. Togli le frecce nell&#x27;ordine giusto finché il tabellone non è vuoto.">
+<link rel="canonical" href="https://apps.devruler.com/ok-ustasi/it/">
+<meta property="og:title" content="Ok Ustası — Gioco di logica rilassante, senza timer">
+<meta property="og:description" content="Tocca una freccia e scivolerà fuori nella direzione in cui punta. Se un&#x27;altra freccia le sbarra la strada, la urta e torna indietro. Togli le frecce nell&#x27;ordine giusto finché il tabellone non è vuoto.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.devruler.com/ok-ustasi/it/">
+<meta property="og:image" content="https://apps.devruler.com/assets/icons/ok-ustasi.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f3ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161413" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="alternate" hreflang="en" href="https://apps.devruler.com/ok-ustasi/"><link rel="alternate" hreflang="ar" href="https://apps.devruler.com/ok-ustasi/ar/"><link rel="alternate" hreflang="az" href="https://apps.devruler.com/ok-ustasi/az/"><link rel="alternate" hreflang="de" href="https://apps.devruler.com/ok-ustasi/de/"><link rel="alternate" hreflang="es" href="https://apps.devruler.com/ok-ustasi/es/"><link rel="alternate" hreflang="fr" href="https://apps.devruler.com/ok-ustasi/fr/"><link rel="alternate" hreflang="hi" href="https://apps.devruler.com/ok-ustasi/hi/"><link rel="alternate" hreflang="id" href="https://apps.devruler.com/ok-ustasi/id/"><link rel="alternate" hreflang="it" href="https://apps.devruler.com/ok-ustasi/it/"><link rel="alternate" hreflang="ja" href="https://apps.devruler.com/ok-ustasi/ja/"><link rel="alternate" hreflang="ko" href="https://apps.devruler.com/ok-ustasi/ko/"><link rel="alternate" hreflang="pt" href="https://apps.devruler.com/ok-ustasi/pt/"><link rel="alternate" hreflang="ru" href="https://apps.devruler.com/ok-ustasi/ru/"><link rel="alternate" hreflang="x-default" href="https://apps.devruler.com/ok-ustasi/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="app-page">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="https://devruler.com/it/" aria-label="devruler">
+      <img class="logo-light" src="/assets/devruler-logo.svg" alt="devruler" width="126" height="28">
+      <img class="logo-dark" src="/assets/devruler-logo-dark.svg" alt="devruler" width="126" height="28">
+    </a>
+    <nav aria-label="Main">
+      <a href="https://devruler.com/it/" class="opt2">Studio</a><a href="https://devruler.com/it/#what-we-do" class="opt">Cosa facciamo</a><a href="/it/" class="" aria-current="page">App</a><a href="/it/#support" class="opt">Assistenza</a>
+      <details class="langmenu"><summary aria-label="Lingua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg><span>Italiano</span></summary><ul><li><a href="/ok-ustasi/" hreflang="en" lang="en" data-set-lang="en">English</a></li><li><a href="/ok-ustasi/" hreflang="tr" lang="tr" data-set-lang="tr">Türkçe</a></li><li><a href="/ok-ustasi/ar/" hreflang="ar" lang="ar" data-save-lang="ar">العربية</a></li><li><a href="/ok-ustasi/az/" hreflang="az" lang="az" data-save-lang="az">Azərbaycan</a></li><li><a href="/ok-ustasi/de/" hreflang="de" lang="de" data-save-lang="de">Deutsch</a></li><li><a href="/ok-ustasi/es/" hreflang="es" lang="es" data-save-lang="es">Español</a></li><li><a href="/ok-ustasi/fr/" hreflang="fr" lang="fr" data-save-lang="fr">Français</a></li><li><a href="/ok-ustasi/hi/" hreflang="hi" lang="hi" data-save-lang="hi">हिन्दी</a></li><li><a href="/ok-ustasi/id/" hreflang="id" lang="id" data-save-lang="id">Indonesia</a></li><li><a href="/ok-ustasi/it/" hreflang="it" lang="it" data-save-lang="it" aria-current="true">Italiano</a></li><li><a href="/ok-ustasi/ja/" hreflang="ja" lang="ja" data-save-lang="ja">日本語</a></li><li><a href="/ok-ustasi/ko/" hreflang="ko" lang="ko" data-save-lang="ko">한국어</a></li><li><a href="/ok-ustasi/pt/" hreflang="pt" lang="pt" data-save-lang="pt">Português</a></li><li><a href="/ok-ustasi/ru/" hreflang="ru" lang="ru" data-save-lang="ru">Русский</a></li></ul></details>
+      <a class="cta" href="https://devruler.com/it/#contact">Contatti</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" style="--a-bg:#1D2462;--a-surface:#283184;--a-line:#36409C;--a-text:#F3F5FB;--a-muted:#BAC2EC;--a-accent:#FFD15C">
+<a class="crumb" href="/it/">← App</a>
+<section class="stage">
+  <div class="stage-hero noshot">
+    <div class="copy">
+      <div class="id"><span class="state">Presto disponibile</span></div>
+      <h1>Ok Ustası</h1>
+      <p class="tag">Gioco di logica rilassante, senza timer</p>
+      <p class="about">Tocca una freccia e scivolerà fuori nella direzione in cui punta. Se un&#x27;altra freccia le sbarra la strada, la urta e torna indietro. Togli le frecce nell&#x27;ordine giusto finché il tabellone non è vuoto.</p>
+      <p class="meta-line">Non ancora disponibile negli store.</p>
+      <p class="meta-line">Gratis · 14 lingue · Negli store come “Ok Ustası: Ok Bulmaca”</p>
+    </div>
+    <div class="stage-media"><span class="icon xl"><img src="/assets/icons/ok-ustasi.png" alt="" width="256" height="256" loading="lazy"></span></div>
+  </div>
+</section>
+<nav class="subnav" aria-label="Ok Ustası"><div class="tabs"><span class="name">Ok Ustası</span><a href="#features">Funzionalità</a><a href="#screens">Schermate</a><a href="#languages">Lingue</a><a href="#help">Assistenza</a></div></nav>
+<section class="sec" id="features">
+  <p class="eyebrow">Funzionalità</p>
+  <div class="head"><h2>Tocca. Scorri. Libera.</h2></div>
+  <div class="feats"><article class="feat"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span><h3>Nessun timer</h3><p>Tocca una freccia e scivolerà fuori nella direzione in cui punta. Ragiona con calma: niente ti mette fretta.</p></article><article class="feat"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h4a2 2 0 1 1 4 0h4v4a2 2 0 1 1 0 4v4H4z"/></svg></span><h3>Ogni livello è risolvibile</h3><p>Ogni tabellone è verificato da un risolutore. La difficoltà cresce da principiante a esperto, con livelli rilassanti per prendere fiato lungo il percorso.</p></article><article class="feat"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><h3>Forme nascoste</h3><p>Frecce lunghe e sinuose si uniscono per formare cuori, stelle, pesci, case e altro ancora.</p></article><article class="feat"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V5M22 20H2"/></svg></span><h3>3 modalità</h3><p>Classica, un viaggio livello dopo livello; Puzzle del giorno, uguale per tutti; e Zen, senza vite e con nuovi livelli infiniti.</p></article><article class="feat"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8.5 15.5a6 6 0 0 1 7 0M3 3l18 18"/></svg></span><h3>Si gioca offline</h3><p>Non servono account né internet, e non interrompe la tua musica o il tuo podcast.</p></article><article class="feat"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></span><h3>Pubblicità equa</h3><p>Mai un annuncio all&#x27;avvio o a metà livello, e nessuno nei primi livelli. Gli annunci con premio sono sempre facoltativi.</p></article></div>
+</section><section class="sec" id="screens">
+  <div class="head"><div><p class="eyebrow">Schermate</p><h2>Uno sguardo dentro.</h2></div>
+  <p>Schermate dalle pagine dello store.</p></div>
+  <ul class="shots" aria-label="Ok Ustası screenshots"><li><img src="/assets/shots/ok-ustasi/it-01.webp" alt="" width="540" height="1174" loading="lazy" decoding="async"></li><li><img src="/assets/shots/ok-ustasi/it-02.webp" alt="" width="540" height="1174" loading="lazy" decoding="async"></li><li><img src="/assets/shots/ok-ustasi/it-03.webp" alt="" width="540" height="1174" loading="lazy" decoding="async"></li><li><img src="/assets/shots/ok-ustasi/it-04.webp" alt="" width="540" height="1174" loading="lazy" decoding="async"></li><li><img src="/assets/shots/ok-ustasi/it-05.webp" alt="" width="540" height="1174" loading="lazy" decoding="async"></li><li><img src="/assets/shots/ok-ustasi/it-06.webp" alt="" width="540" height="1174" loading="lazy" decoding="async"></li><li><img src="/assets/shots/ok-ustasi/it-07.webp" alt="" width="540" height="1174" loading="lazy" decoding="async"></li></ul>
+</section><section class="sec" id="languages">
+  <div class="head"><div><p class="eyebrow">Lingue</p><h2>Disponibile in 14 lingue.</h2></div>
+  <p>L&#x27;app e la sua pagina nello store sono in queste lingue.</p></div>
+  <div class="langs-grid"><div><span>Türkçe</span><span>tr</span></div><div><span>English</span><span>en</span></div><div><span>Deutsch</span><span>de</span></div><div><span>Français</span><span>fr</span></div><div><span>Español</span><span>es</span></div><div><span>Italiano</span><span>it</span></div><div><span>Português</span><span>pt</span></div><div><span>Русский</span><span>ru</span></div><div><span>العربية</span><span>ar</span></div><div><span>Azərbaycan</span><span>az</span></div><div><span>हिन्दी</span><span>hi</span></div><div><span>Indonesia</span><span>id</span></div><div><span>日本語</span><span>ja</span></div><div><span>한국어</span><span>ko</span></div></div>
+</section><section class="sec" id="help">
+  <p class="eyebrow">Assistenza e privacy</p>
+  <div class="cards"><a class="linkcard" href="/ok-ustasi/it/privacy/"><span><b>Informativa sulla privacy</b><small>In inglese e turco</small></span><span class="arrow">→</span></a><a class="linkcard" href="mailto:devruler.support@gmail.com?subject=Ok%20Ustası%20support"><span><b>Assistenza</b><small>devruler.support@gmail.com</small></span><span class="arrow">@</span></a><a class="linkcard" href="/it/"><span><b>Le nostre altre app</b><small>Disponibili e in arrivo</small></span><span class="arrow">→</span></a></div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap cols">
+    <div class="about">
+      <a href="https://devruler.com/it/" aria-label="devruler">
+        <img class="logo-light" src="/assets/devruler-logo.svg" alt="devruler" width="108" height="24">
+        <img class="logo-dark" src="/assets/devruler-logo-dark.svg" alt="devruler" width="108" height="24">
+      </a>
+      <p>Uno studio indipendente che crea le proprie app mobili.</p>
+    </div>
+    <div><h2>Studio</h2><ul>
+      <li><a href="https://devruler.com/it/#what-we-do">Cosa facciamo</a></li>
+      <li><a href="https://devruler.com/it/#process">Processo</a></li>
+      <li><a href="https://devruler.com/it/#contact">Contatti</a></li></ul></div>
+    <div><h2>App</h2><ul>
+      <li><a href="/it/#available">Disponibile</a></li>
+      <li><a href="/it/#coming-soon">In arrivo</a></li>
+      <li><a href="/it/#lab">In laboratorio</a></li></ul></div>
+    <div><h2>Assistenza</h2><ul>
+      <li><a href="/it/#policies">Informative sulla privacy</a></li>
+      <li><a href="/it/#policies">Eliminazione account</a></li>
+      <li><a href="mailto:devruler.support@gmail.com">devruler.support@gmail.com</a></li></ul></div>
+  </div>
+  <div class="wrap base"><span>© 2026 devruler</span><span class="mono">Misuriamo, tagliamo e pubblichiamo idee.</span></div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

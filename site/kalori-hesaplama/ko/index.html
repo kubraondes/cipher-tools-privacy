@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko" data-fixed-lang>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalori Hesaplama — 접시 사진으로 칼로리 확인</title>
+<meta name="description" content="식사 사진을 찍으면 AI가 칼로리를 추정합니다. 본인의 API 키로 작동하며, 중간에 저희 서버를 거치지 않습니다.">
+<link rel="canonical" href="https://apps.devruler.com/kalori-hesaplama/ko/">
+<meta property="og:title" content="Kalori Hesaplama — 접시 사진으로 칼로리 확인">
+<meta property="og:description" content="식사 사진을 찍으면 AI가 칼로리를 추정합니다. 본인의 API 키로 작동하며, 중간에 저희 서버를 거치지 않습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.devruler.com/kalori-hesaplama/ko/">
+<meta property="og:image" content="https://apps.devruler.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f3ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161413" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="alternate" hreflang="en" href="https://apps.devruler.com/kalori-hesaplama/"><link rel="alternate" hreflang="ar" href="https://apps.devruler.com/kalori-hesaplama/ar/"><link rel="alternate" hreflang="az" href="https://apps.devruler.com/kalori-hesaplama/az/"><link rel="alternate" hreflang="de" href="https://apps.devruler.com/kalori-hesaplama/de/"><link rel="alternate" hreflang="es" href="https://apps.devruler.com/kalori-hesaplama/es/"><link rel="alternate" hreflang="fr" href="https://apps.devruler.com/kalori-hesaplama/fr/"><link rel="alternate" hreflang="hi" href="https://apps.devruler.com/kalori-hesaplama/hi/"><link rel="alternate" hreflang="id" href="https://apps.devruler.com/kalori-hesaplama/id/"><link rel="alternate" hreflang="it" href="https://apps.devruler.com/kalori-hesaplama/it/"><link rel="alternate" hreflang="ja" href="https://apps.devruler.com/kalori-hesaplama/ja/"><link rel="alternate" hreflang="ko" href="https://apps.devruler.com/kalori-hesaplama/ko/"><link rel="alternate" hreflang="pt" href="https://apps.devruler.com/kalori-hesaplama/pt/"><link rel="alternate" hreflang="ru" href="https://apps.devruler.com/kalori-hesaplama/ru/"><link rel="alternate" hreflang="x-default" href="https://apps.devruler.com/kalori-hesaplama/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="app-page">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="https://devruler.com/ko/" aria-label="devruler">
+      <img class="logo-light" src="/assets/devruler-logo.svg" alt="devruler" width="126" height="28">
+      <img class="logo-dark" src="/assets/devruler-logo-dark.svg" alt="devruler" width="126" height="28">
+    </a>
+    <nav aria-label="Main">
+      <a href="https://devruler.com/ko/" class="opt2">스튜디오</a><a href="https://devruler.com/ko/#what-we-do" class="opt">우리가 하는 일</a><a href="/ko/" class="" aria-current="page">앱</a><a href="/ko/#support" class="opt">지원</a>
+      <details class="langmenu"><summary aria-label="언어"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg><span>한국어</span></summary><ul><li><a href="/kalori-hesaplama/" hreflang="en" lang="en" data-set-lang="en">English</a></li><li><a href="/kalori-hesaplama/" hreflang="tr" lang="tr" data-set-lang="tr">Türkçe</a></li><li><a href="/kalori-hesaplama/ar/" hreflang="ar" lang="ar" data-save-lang="ar">العربية</a></li><li><a href="/kalori-hesaplama/az/" hreflang="az" lang="az" data-save-lang="az">Azərbaycan</a></li><li><a href="/kalori-hesaplama/de/" hreflang="de" lang="de" data-save-lang="de">Deutsch</a></li><li><a href="/kalori-hesaplama/es/" hreflang="es" lang="es" data-save-lang="es">Español</a></li><li><a href="/kalori-hesaplama/fr/" hreflang="fr" lang="fr" data-save-lang="fr">Français</a></li><li><a href="/kalori-hesaplama/hi/" hreflang="hi" lang="hi" data-save-lang="hi">हिन्दी</a></li><li><a href="/kalori-hesaplama/id/" hreflang="id" lang="id" data-save-lang="id">Indonesia</a></li><li><a href="/kalori-hesaplama/it/" hreflang="it" lang="it" data-save-lang="it">Italiano</a></li><li><a href="/kalori-hesaplama/ja/" hreflang="ja" lang="ja" data-save-lang="ja">日本語</a></li><li><a href="/kalori-hesaplama/ko/" hreflang="ko" lang="ko" data-save-lang="ko" aria-current="true">한국어</a></li><li><a href="/kalori-hesaplama/pt/" hreflang="pt" lang="pt" data-save-lang="pt">Português</a></li><li><a href="/kalori-hesaplama/ru/" hreflang="ru" lang="ru" data-save-lang="ru">Русский</a></li></ul></details>
+      <a class="cta" href="https://devruler.com/ko/#contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" style="--a-bg:#1e1b1a;--a-surface:#2a2624;--a-line:#3a3532;--a-text:#f5f2ef;--a-muted:#a8a09a;--a-accent:#ff7a4d">
+<a class="crumb" href="/ko/">← 앱</a>
+<section class="stage">
+  <div class="stage-hero noshot">
+    <div class="copy">
+      <div class="id"><span class="state">실험</span></div>
+      <h1>Kalori Hesaplama</h1>
+      <p class="tag">접시 사진으로 칼로리 확인</p>
+      <p class="about">식사 사진을 찍으면 AI가 칼로리를 추정합니다. 본인의 API 키로 작동하며, 중간에 저희 서버를 거치지 않습니다.</p>
+      <p class="meta-line">아직 스토어에 출시되지 않았습니다.</p>
+      
+    </div>
+    <div class="stage-media"><span class="icon xl themed" aria-hidden="true">K</span></div>
+  </div>
+</section>
+<nav class="subnav" aria-label="Kalori Hesaplama"><div class="tabs"><span class="name">Kalori Hesaplama</span><a href="#help">지원</a></div></nav>
+<section class="sec" id="help">
+  <p class="eyebrow">지원 및 개인정보</p>
+  <div class="cards"><a class="linkcard" href="mailto:devruler.support@gmail.com?subject=Kalori%20Hesaplama%20support"><span><b>지원</b><small>devruler.support@gmail.com</small></span><span class="arrow">@</span></a><a class="linkcard" href="/ko/"><span><b>다른 앱</b><small>출시됨 및 출시 예정</small></span><span class="arrow">→</span></a></div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap cols">
+    <div class="about">
+      <a href="https://devruler.com/ko/" aria-label="devruler">
+        <img class="logo-light" src="/assets/devruler-logo.svg" alt="devruler" width="108" height="24">
+        <img class="logo-dark" src="/assets/devruler-logo-dark.svg" alt="devruler" width="108" height="24">
+      </a>
+      <p>자체 모바일 앱을 만드는 독립 스튜디오.</p>
+    </div>
+    <div><h2>스튜디오</h2><ul>
+      <li><a href="https://devruler.com/ko/#what-we-do">우리가 하는 일</a></li>
+      <li><a href="https://devruler.com/ko/#process">프로세스</a></li>
+      <li><a href="https://devruler.com/ko/#contact">문의</a></li></ul></div>
+    <div><h2>앱</h2><ul>
+      <li><a href="/ko/#available">출시됨</a></li>
+      <li><a href="/ko/#coming-soon">출시 예정</a></li>
+      <li><a href="/ko/#lab">작업실에서</a></li></ul></div>
+    <div><h2>지원</h2><ul>
+      <li><a href="/ko/#policies">개인정보 처리방침</a></li>
+      <li><a href="/ko/#policies">계정 삭제</a></li>
+      <li><a href="mailto:devruler.support@gmail.com">devruler.support@gmail.com</a></li></ul></div>
+  </div>
+  <div class="wrap base"><span>© 2026 devruler</span><span class="mono">아이디어를 재고, 다듬고, 출시합니다.</span></div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
